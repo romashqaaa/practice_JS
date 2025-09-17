@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уровень 3</title>
+    <script>
+        let name = prompt("Введите имя");
+        let age = Number(prompt("Введите возраст"));
+
+        if (age < 18){
+            console.log(`Привет, ${name}! Ты еще школьник`);
+        } else if(age >= 18 && age <= 65){
+            console.log(`Привет, ${name}! Ты взрослый человек, заходи`);
+        } else{
+            console.log(`Привет, ${name}! Для пожилых людей у нас скидки`);
+        }
+    </script>
+</head>
+<body>
+    <a href="../index.html">Главная</a>
+</body>
+</html>
